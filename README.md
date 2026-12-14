@@ -47,7 +47,7 @@
 | V&V Profile | [docs/vv/00-vv-profile.md](docs/vv/00-vv-profile.md) | 1.0 |
 | ใบงานครั้งที่ 1 | [docs/vv/01-case-analysis.pdf](docs/vv/01-case-analysis.pdf) | ส่งแล้ว |
 | V&V Strategy | [docs/vv/02-vv-strategy.md](docs/vv/02-vv-strategy.md) | 1.0 |
-| CP1 ผลการทบทวน SRS | [docs/vv/cp1/](docs/vv/cp1/) | review-given เสร็จ (ตรวจ T11) · review-received และ SRS 1.1 กำลังทำ |
+| CP1 ผลการทบทวน SRS | [docs/vv/cp1/](docs/vv/cp1/) | review-given (ตรวจ T11) · review-received (จาก T09) · SRS ฉบับ 1.2 tag `srs-v1.1` |
 | จุดตรวจ CP2–CP5 | [docs/vv/](docs/vv/) | ยังไม่ถึงกำหนด |
 
 ## 5. การทำงานร่วมกันและการแจ้งข้อบกพร่อง
